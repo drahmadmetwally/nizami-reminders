@@ -1,0 +1,1 @@
+{"name":"nizami-reminders","private":true,"type":"module","dependencies":{"pg":"^8.13.1","tweetsodium":"^0.0.4","web-push":"^3.6.7"}}
